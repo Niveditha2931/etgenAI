@@ -1,0 +1,53 @@
+amount,category,vendor,date,description
+85000,cloud,AWS EC2,2024-01-05,Production server instances
+12000,saas,Slack,2024-01-07,Team communication tool
+45000,marketing,Google Ads,2024-01-08,Q1 digital campaign
+120000,cloud,AWS S3,2024-01-10,Storage and CDN costs
+8500,saas,Zoom,2024-01-12,Video conferencing subscription
+15000,travel,Indigo Airlines,2024-01-14,Sales team travel to Mumbai
+95000,cloud,AWS EC2,2024-01-15,Production server instances
+32000,operations,Cleaning Services,2024-01-15,Monthly office cleaning
+12000,saas,Slack,2024-01-17,Team communication duplicate charge
+78000,saas,Salesforce,2024-01-18,CRM platform annual
+45000,marketing,Meta Ads,2024-01-20,Facebook campaign
+22000,hardware,Dell,2024-01-21,Replacement keyboards and monitors
+18000,travel,MakeMyTrip,2024-01-22,Conference travel bookings
+9500,saas,Notion,2024-01-23,Knowledge management tool
+310000,cloud,Azure,2024-01-24,Abnormal data egress charges
+55000,saas,HubSpot,2024-01-25,Marketing automation
+8500,saas,Zoom,2024-01-27,Video conferencing - second charge
+14000,operations,Security Agency,2024-01-28,Guard services
+180000,payroll,Contractor Payments,2024-01-29,Freelance developers
+12500,saas,Jira,2024-02-01,Project management tool
+95000,cloud,AWS EC2,2024-02-03,Production server instances
+8500,saas,Zoom,2024-02-05,Video conferencing subscription
+42000,marketing,LinkedIn Ads,2024-02-06,B2B lead generation
+15500,travel,Hotel Taj,2024-02-08,Executive accommodation
+9800,saas,Notion,2024-02-09,Knowledge management tool
+12500,saas,Jira,2024-02-11,Project management - second charge
+285000,cloud,AWS EC2,2024-02-12,Abnormal spike in compute usage
+62000,saas,Salesforce,2024-02-13,CRM additional licenses
+200000,cloud,GCP BigQuery,2024-02-15,Data warehouse processing costs
+11000,operations,Courier Services,2024-02-17,Document delivery
+8200,saas,Figma,2024-02-18,Design collaboration tool
+25000,marketing,Content Agency,2024-02-19,Blog content creation
+55000,saas,HubSpot,2024-02-20,Marketing automation monthly
+120000,cloud,AWS S3,2024-02-22,Storage costs
+19000,travel,AirAsia,2024-02-23,Product team travel to Bangalore
+8200,saas,Figma,2024-02-25,Design tool second charge
+14500,saas,GitHub,2024-02-26,Code repository and CI/CD
+95000,cloud,AWS EC2,2024-03-01,Production server instances
+12000,saas,Slack,2024-03-03,Team communication tool
+45000,marketing,Google Ads,2024-03-04,Q1 search campaign continuation
+195000,cloud,AWS EC2,2024-03-05,Abnormal spike - dev environment not shut down
+8500,saas,Zoom,2024-03-07,Video conferencing subscription
+22000,operations,Pantry Supplies,2024-03-08,Office pantry monthly
+78000,saas,Salesforce,2024-03-09,CRM platform monthly
+14500,saas,GitHub,2024-03-11,Code repository monthly
+9800,saas,Notion,2024-03-12,Knowledge management monthly
+32000,hardware,HP,2024-03-13,Printer cartridges bulk order
+55000,saas,HubSpot,2024-03-14,Marketing automation
+150000,cloud,Datadog,2024-03-15,Monitoring and observability tool
+18000,travel,Ola Corporate,2024-03-16,Employee cab reimbursements
+8200,saas,Figma,2024-03-17,Design collaboration tool
+25000,marketing,SEO Agency,2024-03-18,Organic traffic optimization
